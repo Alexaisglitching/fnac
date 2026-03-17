@@ -24,6 +24,18 @@ img {
     color: gray;
 }
 
-.txt_gr-c {
+.txt_gr {
     color: gray;
+}
+
+.botao {
+    background-color: orange;
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
