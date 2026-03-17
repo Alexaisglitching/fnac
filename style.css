@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.log {
+    width: 15%;
+}
+
+img {
+    width: 100%;
+}
+
+.txt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.txt_gr-c {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+}
+
+.txt_gr-c {
+    color: gray;
+}
